@@ -1,0 +1,329 @@
+{
+  "destinations": [
+    {
+      "name": "Coorg",
+      "region": "Kodagu, Karnataka",
+      "tagline": "Misty Coffee Estates & Hidden Cascades",
+      "best_time": "Oct – Mar",
+      "avg_daily_cost_per_person": 1500,
+      "weather": "21°C • Misty",
+      "image_url": "https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=900&q=80",
+      "attractions": [
+        {
+          "place_name": "Mandalpatti Peak",
+          "category": "Viewpoint",
+          "is_hidden_gem": 1,
+          "description": "Off-road misty grassland ridge inside Pushpagiri Reserve with sweeping 360-degree valley views at sunrise.",
+          "entry_fee": "₹50 entry + ₹600 shared jeep",
+          "best_time_to_visit": "6:00 AM – 9:00 AM",
+          "travel_tip": "Book a 4x4 jeep from Madikeri town; regular hatchbacks cannot climb the final rocky stretch."
+        },
+        {
+          "place_name": "Chelavara Falls",
+          "category": "Waterfall",
+          "is_hidden_gem": 1,
+          "description": "Tortoise-shaped rock cascade tucked inside dense coffee estates near Virajpet, far quieter than Abbey Falls.",
+          "entry_fee": "₹30",
+          "best_time_to_visit": "8:00 AM – 4:00 PM",
+          "travel_tip": "Avoid stepping onto wet mossy rocks near the plunge pool."
+        },
+        {
+          "place_name": "Kote Betta Trek",
+          "category": "Adventure & Trek",
+          "is_hidden_gem": 1,
+          "description": "Third highest peak in Coorg near Hattihole, featuring a quiet forest trail and an ancient stone Shiva shrine at the summit.",
+          "entry_fee": "Free",
+          "best_time_to_visit": "6:30 AM – 11:00 AM",
+          "travel_tip": "Carry water and snacks; there are no shops after Hattihole village."
+        },
+        {
+          "place_name": "Nalknad Palace",
+          "category": "Culture & Photography",
+          "is_hidden_gem": 1,
+          "description": "Secluded 18th-century Kodava royal hunting lodge at the foot of Tadiandamol with intricate wooden carvings and zero crowds.",
+          "entry_fee": "₹20",
+          "best_time_to_visit": "9:30 AM – 4:30 PM",
+          "travel_tip": "Combine this with a morning trek up Tadiandamol peak."
+        },
+        {
+          "place_name": "Abbey Falls",
+          "category": "Waterfall",
+          "is_hidden_gem": 0,
+          "description": "Iconic 70-foot waterfall surrounded by spice and coffee plantations, viewed from a hanging bridge.",
+          "entry_fee": "₹50",
+          "best_time_to_visit": "8:30 AM – 11:00 AM",
+          "travel_tip": "Visit early morning to avoid weekend tour buses."
+        },
+        {
+          "place_name": "Namdroling Monastery (Golden Temple)",
+          "category": "Culture & Photography",
+          "is_hidden_gem": 0,
+          "description": "Vibrant Tibetan Buddhist settlement in Bylakuppe featuring 40-foot gilded statues and intricate murals.",
+          "entry_fee": "Free",
+          "best_time_to_visit": "9:00 AM – 5:00 PM",
+          "travel_tip": "Dress modestly and catch the afternoon prayer chanting session."
+        }
+      ]
+    },
+    {
+      "name": "Chikmagalur",
+      "region": "Malnad, Karnataka",
+      "tagline": "Mullayanagiri Peaks & Emerald Trails",
+      "best_time": "Sep – Apr",
+      "avg_daily_cost_per_person": 1400,
+      "weather": "20°C • Breezy",
+      "image_url": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=900&q=80",
+      "attractions": [
+        {
+          "place_name": "Z Point (Kemmangundi)",
+          "category": "Viewpoint",
+          "is_hidden_gem": 1,
+          "description": "Dramatic narrow mountain ridge reached via a scenic 30-minute cliffside trail above Shanti Falls.",
+          "entry_fee": "₹50",
+          "best_time_to_visit": "4:00 PM – 6:00 PM",
+          "travel_tip": "Carry a windcheater; cloud cover rolls in fast after 4:30 PM."
+        },
+        {
+          "place_name": "Jhari Falls (Buttermilk Falls)",
+          "category": "Waterfall",
+          "is_hidden_gem": 1,
+          "description": "White veil-like cascade hidden inside a private coffee plantation, accessible via forest jeep track.",
+          "entry_fee": "₹500 shared jeep",
+          "best_time_to_visit": "9:00 AM – 3:00 PM",
+          "travel_tip": "Wear water-friendly sandals as you walk across shallow streams."
+        },
+        {
+          "place_name": "Hirekolale Lake",
+          "category": "Nature & Photography",
+          "is_hidden_gem": 1,
+          "description": "Peaceful man-made reservoir framed by the Western Ghats, famous for mirror-like sunset reflections.",
+          "entry_fee": "Free",
+          "best_time_to_visit": "5:00 PM – 6:30 PM",
+          "travel_tip": "Zero commercialization—carry your own water and snacks."
+        },
+        {
+          "place_name": "Kyatanamakki Hill Station",
+          "category": "Viewpoint",
+          "is_hidden_gem": 1,
+          "description": "Unspoiled rolling grass hills near Horanadu accessible via an adventurous 4x4 estate trail with misty sunsets.",
+          "entry_fee": "₹500 jeep ride",
+          "best_time_to_visit": "4:00 PM – 6:15 PM",
+          "travel_tip": "Best visited from Kalasa or Horanadu side."
+        },
+        {
+          "place_name": "Mullayanagiri Peak",
+          "category": "Adventure & Trek",
+          "is_hidden_gem": 0,
+          "description": "Highest peak in Karnataka at 1,930m with 450 stone steps leading through swirling clouds to a summit shrine.",
+          "entry_fee": "Free (₹50 parking)",
+          "best_time_to_visit": "6:30 AM – 9:30 AM",
+          "travel_tip": "Start before 7 AM on weekends to beat traffic on the narrow ghat road."
+        },
+        {
+          "place_name": "Coffee Yatra Museum",
+          "category": "Local Experience",
+          "is_hidden_gem": 0,
+          "description": "Interactive museum run by the Coffee Board showcasing bean processing, roasting, and Malnad coffee history.",
+          "entry_fee": "₹50",
+          "best_time_to_visit": "10:00 AM – 5:00 PM",
+          "travel_tip": "Closed on weekends; visit on a weekday afternoon."
+        }
+      ]
+    },
+    {
+      "name": "Ooty",
+      "region": "Nilgiris, Tamil Nadu",
+      "tagline": "Nilgiri Tea Gardens & Heritage Toy Train",
+      "best_time": "Oct – Jun",
+      "avg_daily_cost_per_person": 1750,
+      "weather": "17°C • Crisp",
+      "image_url": "https://images.unsplash.com/photo-1589182373726-e4f658ab50f0?auto=format&fit=crop&w=900&q=80",
+      "attractions": [
+        {
+          "place_name": "Avalanche Lake & Upper Bhavani",
+          "category": "Nature & Photography",
+          "is_hidden_gem": 1,
+          "description": "Pristine emerald lake surrounded by shola forests and wild orchids, 24 km away from crowded Ooty town.",
+          "entry_fee": "₹200 forest safari bus",
+          "best_time_to_visit": "8:30 AM – 2:00 PM",
+          "travel_tip": "Private vehicles are restricted beyond the checkpost; take the forest department eco-bus."
+        },
+        {
+          "place_name": "Needle Rock Viewpoint (Gudalur)",
+          "category": "Viewpoint",
+          "is_hidden_gem": 1,
+          "description": "Conical rock cliff offering a 360-degree panorama of the Mudumalai valley and misty Nilgiri slopes.",
+          "entry_fee": "₹30",
+          "best_time_to_visit": "3:30 PM – 5:30 PM",
+          "travel_tip": "Short 15-minute uphill walk from the main highway."
+        },
+        {
+          "place_name": "Cairn Hill Reserve Forest",
+          "category": "Nature & Photography",
+          "is_hidden_gem": 1,
+          "description": "Quiet cypress-lined forest trail with a wooden canopy walkway and zero commercial stalls.",
+          "entry_fee": "₹30",
+          "best_time_to_visit": "9:00 AM – 4:00 PM",
+          "travel_tip": "Great spot for birdwatching and peaceful photography away from Ooty Lake."
+        },
+        {
+          "place_name": "Catherine Falls (Kotagiri)",
+          "category": "Waterfall",
+          "is_hidden_gem": 1,
+          "description": "Double-cascading 250-foot waterfall surrounded by lush tea estates near Kotagiri, viewed from Dolphin's Nose.",
+          "entry_fee": "Free",
+          "best_time_to_visit": "9:00 AM – 3:00 PM",
+          "travel_tip": "Drive via Kotagiri rather than the crowded Coonoor road."
+        },
+        {
+          "place_name": "Nilgiri Mountain Railway (Toy Train)",
+          "category": "Culture & Photography",
+          "is_hidden_gem": 0,
+          "description": "UNESCO World Heritage meter-gauge train winding across stone viaducts, tunnels, and tea estates to Coonoor.",
+          "entry_fee": "₹30 – ₹295",
+          "best_time_to_visit": "9:15 AM departure",
+          "travel_tip": "Book tickets on IRCTC ahead, or queue early for unreserved seats."
+        },
+        {
+          "place_name": "Government Botanical Gardens",
+          "category": "Nature & Photography",
+          "is_hidden_gem": 0,
+          "description": "55-acre terraced garden established in 1848 featuring rare ferns and a 20-million-year-old fossilized tree.",
+          "entry_fee": "₹50",
+          "best_time_to_visit": "9:00 AM – 12:00 PM",
+          "travel_tip": "Walk up to the top tier for quieter lawns and great photo angles."
+        }
+      ]
+    },
+    {
+      "name": "Mysuru",
+      "region": "Southern Karnataka",
+      "tagline": "Royal Palaces, Silk & Heritage Markets",
+      "best_time": "Oct – Mar",
+      "avg_daily_cost_per_person": 1200,
+      "weather": "25°C • Sunny",
+      "image_url": "https://images.unsplash.com/photo-1600100397608-f010f423b971?auto=format&fit=crop&w=900&q=80",
+      "attractions": [
+        {
+          "place_name": "Venugopala Swamy Temple (KRS Backwaters)",
+          "category": "Culture & Photography",
+          "is_hidden_gem": 1,
+          "description": "12th-century Hoysala-style stone temple relocated brick-by-brick onto a scenic peninsula in the KRS backwaters.",
+          "entry_fee": "Free",
+          "best_time_to_visit": "4:30 PM – 6:15 PM",
+          "travel_tip": "Much calmer and more photogenic at sunset than Brindavan Gardens."
+        },
+        {
+          "place_name": "Karanji Lake & Butterfly Park",
+          "category": "Nature & Photography",
+          "is_hidden_gem": 1,
+          "description": "Tranquil 90-acre urban lake at the foot of Chamundi Hill with India's largest walk-through aviary.",
+          "entry_fee": "₹50",
+          "best_time_to_visit": "8:30 AM – 11:00 AM",
+          "travel_tip": "Closed on Tuesdays; rent a pedal boat for ₹100."
+        },
+        {
+          "place_name": "Balmuri & Edmuri Falls",
+          "category": "Waterfall",
+          "is_hidden_gem": 1,
+          "description": "Low check-dam cascades along the Cauvery river surrounded by coconut groves, 16 km outside Mysuru.",
+          "entry_fee": "₹20",
+          "best_time_to_visit": "7:30 AM – 10:30 AM",
+          "travel_tip": "Visit early morning on weekdays for a peaceful riverside walk."
+        },
+        {
+          "place_name": "Folklore Museum (Manasagangotri)",
+          "category": "Culture & Photography",
+          "is_hidden_gem": 1,
+          "description": "Hidden gem inside Mysore University campus housing 6,500+ rare Yakshagana masks, puppets, and royal artifacts.",
+          "entry_fee": "₹20",
+          "best_time_to_visit": "10:30 AM – 4:30 PM",
+          "travel_tip": "Closed on Sundays and second Saturdays."
+        },
+        {
+          "place_name": "Mysore Palace (Amba Vilas)",
+          "category": "Culture & Photography",
+          "is_hidden_gem": 0,
+          "description": "Opulent Indo-Saracenic royal residence famous for stained-glass ceilings, carved rosewood doors, and Sunday illuminations.",
+          "entry_fee": "₹100",
+          "best_time_to_visit": "10:00 AM or Sunday 7:00 PM",
+          "travel_tip": "Nearly 100,000 bulbs light up the palace every Sunday from 7:00 PM to 7:45 PM."
+        },
+        {
+          "place_name": "Devaraja Market",
+          "category": "Local Experience",
+          "is_hidden_gem": 0,
+          "description": "130-year-old heritage bazaar bursting with conical mounds of kumkum, Mysore mallige jasmine, and sandalwood.",
+          "entry_fee": "Free",
+          "best_time_to_visit": "8:00 AM – 10:30 AM",
+          "travel_tip": "Pair a morning walk here with hot masala dosa at nearby Vinayaka Mylari."
+        }
+      ]
+    },
+    {
+      "name": "Gokarna",
+      "region": "Uttara Kannada, Karnataka",
+      "tagline": "Cliffside Beach Treks & Sunset Coves",
+      "best_time": "Oct – Mar",
+      "avg_daily_cost_per_person": 1600,
+      "weather": "28°C • Coastal",
+      "image_url": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=80",
+      "attractions": [
+        {
+          "place_name": "Yana Caves",
+          "category": "Adventure & Trek",
+          "is_hidden_gem": 1,
+          "description": "Towering 300-foot black crystalline karst rock monoliths hidden inside the Sahyadri rainforest 50 km from Gokarna.",
+          "entry_fee": "₹50",
+          "best_time_to_visit": "8:30 AM – 12:00 PM",
+          "travel_tip": "Easy 1 km forest trail; watch out for leeches during monsoon months."
+        },
+        {
+          "place_name": "Mirjan Fort",
+          "category": "Culture & Photography",
+          "is_hidden_gem": 1,
+          "description": "16th-century laterite stone fort covered in velvety green moss, quiet moats, and secret passageways.",
+          "entry_fee": "₹25",
+          "best_time_to_visit": "9:00 AM – 11:00 AM",
+          "travel_tip": "Located 22 km north of Gokarna—easy stop on the way from Kumta."
+        },
+        {
+          "place_name": "Vibhooti Falls",
+          "category": "Waterfall",
+          "is_hidden_gem": 1,
+          "description": "Crystal-clear limestone waterfall tucked deep in the Western Ghats near Yana, ideal for a refreshing forest dip.",
+          "entry_fee": "₹20",
+          "best_time_to_visit": "9:30 AM – 3:30 PM",
+          "travel_tip": "Combine Vibhooti Falls and Yana Caves into one half-day trip."
+        },
+        {
+          "place_name": "Belekan to Paradise Secret Cove",
+          "category": "Adventure & Trek",
+          "is_hidden_gem": 1,
+          "description": "Quiet southern approach trail from Belekan fishing village to Paradise Beach, bypassing the crowded Om Beach path.",
+          "entry_fee": "Free",
+          "best_time_to_visit": "4:00 PM – 6:00 PM",
+          "travel_tip": "Carry a flashlight if returning after sunset."
+        },
+        {
+          "place_name": "Five-Beach Cliff Trek (Kudle to Paradise)",
+          "category": "Adventure & Trek",
+          "is_hidden_gem": 0,
+          "description": "Scenic coastal ridge hike connecting Kudle, Om, Half Moon, and Paradise beaches with Arabian Sea panoramas.",
+          "entry_fee": "Free (₹300 optional return boat)",
+          "best_time_to_visit": "7:00 AM – 10:30 AM",
+          "travel_tip": "Carry at least 1.5L of water per person and wear proper grip shoes."
+        },
+        {
+          "place_name": "Om Beach Sunset Point",
+          "category": "Viewpoint",
+          "is_hidden_gem": 0,
+          "description": "Naturally Om-shaped shoreline lined with cliffside cafes offering unobstructed sunsets over the Arabian Sea.",
+          "entry_fee": "Free",
+          "best_time_to_visit": "5:00 PM – 6:30 PM",
+          "travel_tip": "Walk up to the rocky headland between Om and Kudle for the best sunset photos."
+        }
+      ]
+    }
+  ]
+}
